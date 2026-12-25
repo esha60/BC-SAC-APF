@@ -1,0 +1,15 @@
+# BC-SAC-APF. Python 3.8 (CARLA 0.9.14/0.9.15 client wheels).
+#
+# CARLA: the paper uses 0.9.14 (Section III-A). For a 0.9.15 server install carla==0.9.15 and
+#   export WIRIN_CARLA_VERSION=0.9.15
+# (the environment warns on a version mismatch). If no wheel exists for your platform, leave
+# the carla line out and set CARLA_ROOT to the simulator folder; the environment then loads
+# PythonAPI/carla/dist/carla-*.egg for your Python version.
+carla==0.9.14
+torch==2.3.1
+torchvision==0.18.1
+numpy==1.24.4
+opencv-python==4.2.0.34
+pillow==10.4.0
+matplotlib==3.7.5
+pytest>=7
